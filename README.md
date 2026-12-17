@@ -9,7 +9,7 @@ Publish and share Angular libraries with a little help from 📦 **[ng-packagr](
 
 Eliminating build tooling complexity *for developers* (rather than leaving it *to them*),
 `ng-packagr` has become the go-to choice for library development in the Angular ecosystem.
-Partnering with the Angular team, I brought `ng-packagr` into the Angular CLI,
+Partnering with the Angular team, I brought [`ng-packagr` into the Angular CLI](https://github.com/angular/devkit/pull/444),
 transforming a community-driven open source project into **[the primary build engine for the Angular library ecosystem](https://angular.dev/tools/libraries/creating-libraries#publishing-your-library)** 📚.
 
 
