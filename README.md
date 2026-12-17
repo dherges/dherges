@@ -9,7 +9,7 @@ Publish and share Angular libraries with a little help from 📦 **[ng-packagr](
 
 Eliminating build tool complexity *for developers* (rather than leaving it *to them*),
 `ng-packagr` became the go-to choice for library development in the Angular ecosystem.
-Partnering with the Angular team, I contributed the [upstream builder for `ng-packagr` in the Angular CLI](https://github.com/angular/devkit/pull/444),
+Partnering with the Angular team, I contributed the [upstream builder in the Angular CLI](https://github.com/angular/devkit/pull/444),
 transforming a community-driven open source project into **the primary library build engine for the Angular ecosystem** 📚.
 
 [Serving for 8+ years](https://github.com/angular/angular-cli/releases/tag/v22.3.0) and [peaking at 2M+ weekly downloads on npm](https://www.npmjs.com/package/ng-packagr),
