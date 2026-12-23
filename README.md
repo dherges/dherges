@@ -12,7 +12,7 @@ Partnering with the Angular team, I contributed the [upstream builder in the Ang
 transforming a community-driven open source project into **the go-to choice for library development in the Angular ecosystem.** 📚.
 
 [Serving for 8+ years](https://github.com/angular/angular-cli/releases/tag/v22.3.0) and [peaking at 2M+ weekly downloads on npm](https://www.npmjs.com/package/ng-packagr),
-the project reached a natural conclusion when the Angular team introduced a native builder with `@angular/build:library`
+the project reached a natural conclusion when the Angular team introduced the native `@angular/build:library` builder
 &mdash; wrapping up an amazing open source journey.
 Thank You, Angular! ❤️
 
