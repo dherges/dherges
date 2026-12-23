@@ -7,9 +7,9 @@ I am a software engineer and open source contributor.
 Publish and share Angular libraries with a little help from 📦 **[ng-packagr](https://github.com/ng-packagr/ng-packagr/)** 📦.
 
 Eliminating build tool complexity *for developers* (rather than leaving it *to them*),
-`ng-packagr` became the go-to choice for library development in the Angular ecosystem.
+I created `ng-packagr` with a simple goal: build it, ship it.
 Partnering with the Angular team, I contributed the [upstream builder in the Angular CLI](https://github.com/angular/devkit/pull/444),
-transforming a community-driven open source project into **the primary library build engine for the Angular ecosystem** 📚.
+transforming a community-driven open source project into **the go-to choice for library development in the Angular ecosystem.** 📚.
 
 [Serving for 8+ years](https://github.com/angular/angular-cli/releases/tag/v22.3.0) and [peaking at 2M+ weekly downloads on npm](https://www.npmjs.com/package/ng-packagr),
 the project reached a natural conclusion when the Angular team introduced a native builder with `@angular/build:library`
