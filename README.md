@@ -2,7 +2,6 @@
 
 I am a software engineer and open source contributor.
 
-
 ### 🚀 Empowering the Angular library ecosystem
 
 Publish and share Angular libraries with a little help from 📦 **[ng-packagr](https://github.com/ng-packagr/ng-packagr/)** 📦.
@@ -13,13 +12,27 @@ Partnering with the Angular team, I contributed the [upstream builder in the Ang
 transforming a community-driven open source project into **the primary library build engine for the Angular ecosystem** 📚.
 
 [Serving for 8+ years](https://github.com/angular/angular-cli/releases/tag/v22.3.0) and [peaking at 2M+ weekly downloads on npm](https://www.npmjs.com/package/ng-packagr),
-the project reached a natural conclusion when the Angular team introduced `@angular/build:library`
+the project reached a natural conclusion when the Angular team introduced a native builder with `@angular/build:library`
 &mdash; wrapping up an amazing open source journey.
+Thank You, Angular! ❤️
+
+### 🌦️ To the Clouds and back
+
+In 2026, I contributed to [Prometheus](https://github.com/prometheus), [Envoy Proxy](https://github.com/envoyproxy), [OpenTelemetry](https://github.com/open-telemetry), and [Angular](https://github.com/angular).
+
+### 📚 Books, Books, Books
+
+Looking at my desk, you'll find these books:
+
+| [![Site Reliability Engineering](https://www.oreilly.com/covers/urn:orm:book:9798341607675/296w/?format=webp)](https://www.oreilly.com/library/view/site-reliability-engineering/9798341607675/) | [![Building Resilient Distributed Systems](https://www.oreilly.com/covers/urn:orm:book:9781098163532/296w/?format=webp)](https://www.oreilly.com/library/view/building-resilient-distributed/9781098163532/) | [![Designing Distributed Systems](https://www.oreilly.com/covers/urn:orm:book:9781098156343/296w/?format=webp)](https://www.oreilly.com/library/view/designing-distributed-systems/9781098156343/) | [![Kubernetes: Up and Running](https://www.oreilly.com/covers/urn:orm:book:9781098110192/296w/?format=webp)](https://www.oreilly.com/library/view/kubernetes-up-and/9781098110192/) | [![Building Microservices](https://www.oreilly.com/covers/urn:orm:book:9781492034018/296w/?format=webp)](https://www.oreilly.com/library/view/building-microservices-2nd/9781492034018/) |
+| :---: | :---: | :---: | :---: | :---: |
+| **Site Reliability Engineering** (2nd Ed.) | **Building Resilient Distributed Systems** | **Designing Distributed Systems** (2nd Ed.) | **Kubernetes: Up and Running** (3rd Ed.) | **Building Microservices** (2nd Ed.) |
+
+And a few more...!
 
 ### 💥 Open Source
 
-While my professional focus has turned to building systems for financial institutions by the day,
-I'm still amazed by the Open Source community, their grit, their grind, and the amazing things coming out of it.
+The grit. The grind. Open Source is a relay race, the saying goes.
 In basketball terminology:
 
 > "I need a little bit more dose of nasty.
