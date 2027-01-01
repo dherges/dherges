@@ -20,6 +20,8 @@ Thank You, Angular! ❤️
 
 In 2026, I contributed to [Prometheus](https://github.com/prometheus), [Envoy Proxy](https://github.com/envoyproxy), [OpenTelemetry](https://github.com/open-telemetry), and [Angular](https://github.com/angular).
 
+In 2027, my contributions so far include: [OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib).
+
 ### 📚 Books, Books, Books
 
 Looking at my desk, you'll find these books:
